@@ -1,0 +1,24 @@
+{
+  "codes": {
+    "UPDATE2027": {
+      "enabled": false,
+      "expiresAt": "2027-12-31T23:59:59Z",
+      "label": "Example: next update (disabled)",
+      "maxUsesPerPlayer": 1,
+      "rewards": {
+        "bonks": 1000
+      },
+      "startsAt": "2027-01-01T00:00:00Z"
+    },
+    "WELCOME": {
+      "enabled": true,
+      "label": "Welcome code",
+      "maxUsesPerPlayer": 1,
+      "rewards": {
+        "bonks": 500
+      }
+    }
+  },
+  "hashed": {},
+  "schema": 1
+}
